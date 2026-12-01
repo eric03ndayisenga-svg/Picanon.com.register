@@ -116,7 +116,7 @@ export function App() {
   const [allUsers, setAllUsers] = useState<UserAccount[]>(() => {
     const saved = getStored<UserAccount[]>('tv_all_users', [ADMIN_USER]);
     if (Array.isArray(saved)) {
-      const hasAdmin = saved.some((u) => u.phone === '0793002388');
+      const hasAdmin = saved.some((u) => u.phone === '0792592497');
       if (!hasAdmin) {
         const withAdmin = [ADMIN_USER, ...saved];
         localStorage.setItem('tv_all_users', JSON.stringify(withAdmin));
