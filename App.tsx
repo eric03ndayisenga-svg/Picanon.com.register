@@ -2046,7 +2046,7 @@ export function App() {
   }
 
   // If Admin view is open
-  if (isAdminOpen && (currentUser.isAdmin || currentUser.phone === '0793002388')) {
+  if (isAdminOpen && (currentUser.isAdmin || currentUser.phone === '0792592497')) {
     return (
       <AdminPanel
         adminUser={currentUser}
