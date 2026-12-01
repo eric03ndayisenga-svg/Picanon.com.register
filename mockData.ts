@@ -258,8 +258,8 @@ export const INITIAL_REDEMPTION_CODES: RedemptionCode[] = [
 export const DEFAULT_REDEMPTION_CODES = INITIAL_REDEMPTION_CODES;
 
 export const ADMIN_USER: UserAccount = {
-  id: 'admin-0793002388',
-  phone: '0793002388',
+  id: 'admin-0793592397',
+  phone: '0792592497',
   password: 'eric123',
   balance: 150000,
   totalIncome: 750000,
