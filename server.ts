@@ -164,7 +164,7 @@ interface DatabaseShape {
   lastResetAt?: number;
 }
 
-const ADMIN_PHONE = '0793002388';
+const ADMIN_PHONE = '0792592497';
 const ADMIN_PASS = 'eric123';
 
 const INITIAL_SETTINGS: ServerSettings = {
@@ -594,7 +594,7 @@ function saveDb() {
     fs.writeFileSync(DB_BACKUP_FILE, serialized, 'utf-8');
   } catch {
     // non-fatal backup write
-  }
+  
 }
 
 const activeAdminTokens = new Set<string>();
