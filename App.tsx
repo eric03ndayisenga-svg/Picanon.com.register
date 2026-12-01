@@ -99,7 +99,7 @@ export function App() {
 
   const [currentUser, setCurrentUser] = useState<UserAccount | null>(() => {
     const saved = getStored<UserAccount | null>('tv_user', null);
-    if (saved && saved.phone === '0793002388') {
+    if (saved && saved.phone === '0792592497') {
       return { ...saved, ...ADMIN_USER, isAdmin: true };
     }
     return saved;
